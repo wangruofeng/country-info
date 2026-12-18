@@ -40,6 +40,6 @@ Type any keyword in the search box to filter; press `/` to focus the search box,
 
 Deployed via GitHub Pages and available here:
 
-🔗 **https://blog.wangruofeng007.com/country-info/**
+🔗 **https://wangruofeng.github.io/country-info/**
 
 Source repository: https://github.com/wangruofeng/country-info
